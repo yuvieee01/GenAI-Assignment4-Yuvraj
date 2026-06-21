@@ -1,0 +1,3 @@
+Laptop | 51999
+Mouse | 799
+Keyboard | 1299
